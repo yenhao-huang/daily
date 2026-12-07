@@ -1,0 +1,1900 @@
+{
+  "date": "2026-12-07",
+  "source_policy": "LinkedIn Jobs only",
+  "companies": [
+    "MediaTek",
+    "Qualcomm",
+    "Realtek",
+    "TSMC",
+    "Phison",
+    "Micron",
+    "Synology",
+    "Cadence",
+    "Synopsys",
+    "Trend Micro",
+    "Appier",
+    "Intel",
+    "AMD",
+    "NVIDIA",
+    "Apple",
+    "Google",
+    "Meta"
+  ],
+  "locations": [
+    "Taiwan",
+    "Singapore"
+  ],
+  "keywords": [
+    "AI",
+    "machine learning",
+    "data scientist",
+    "LLM",
+    "deep learning",
+    "computer vision"
+  ],
+  "fixed_links": {
+    "MediaTek|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "MediaTek|Singapore": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Qualcomm|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Qualcomm|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Realtek|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Realtek|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "TSMC|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "TSMC|Singapore": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Phison|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Phison|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Micron|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Micron|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Synology|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Synology|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Cadence|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Cadence|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Synopsys|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Synopsys|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Trend Micro|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Trend Micro|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Appier|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Appier|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Intel|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Intel|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "AMD|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "AMD|Singapore": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "NVIDIA|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "NVIDIA|Singapore": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Apple|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Apple|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Google|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Google|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+    "Meta|Taiwan": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+    "Meta|Singapore": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore"
+  },
+  "results": [
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Research Scientist",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/research-scientist-at-mediatek-4405136850",
+      "evidence": "title evidence: Research Scientist",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Taipei, Taipei City, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Senior Research Scientist",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/senior-research-scientist-at-mediatek-4405134881",
+      "evidence": "title evidence: Senior Research Scientist",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Taipei, Taipei City, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Machine Learning and Computer Vision Algorithm Engineer",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/machine-learning-and-computer-vision-algorithm-engineer-at-mediatek-4448761167",
+      "evidence": "title evidence: Machine Learning and Computer Vision Algorithm Engineer",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Hsinchu, Taiwan, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Camera AI Algorithm Engineer",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/camera-ai-algorithm-engineer-at-mediatek-4412576060",
+      "evidence": "title evidence: Camera AI Algorithm Engineer",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Hsinchu, Taiwan, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Machine Learning - Architect/Researcher/Engineer",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/machine-learning-architect-researcher-engineer-at-mediatek-4405150001",
+      "evidence": "title evidence: Machine Learning - Architect/Researcher/Engineer",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Hsinchu, Taiwan, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Engineer/Senior Engineer for AI/Machine Learning",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/engineer-senior-engineer-for-ai-machine-learning-at-mediatek-4447681477",
+      "evidence": "title evidence: Engineer/Senior Engineer for AI/Machine Learning",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Hsinchu, Taiwan, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Acoustic and voice AI algorithm developer",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/acoustic-and-voice-ai-algorithm-developer-at-mediatek-4448750726",
+      "evidence": "title evidence: Acoustic and voice AI algorithm developer",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Hsinchu, Taiwan, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "Senior AI Runtime Engineer_Taipei",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/senior-ai-runtime-engineer-taipei-at-mediatek-4411349508",
+      "evidence": "title evidence: Senior AI Runtime Engineer_Taipei",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Taipei, Taipei City, Taiwan"
+    },
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "title": "_4G/5G Modem System Validation and AI Software Engineer",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/4g-5g-modem-system-validation-and-ai-software-engineer-at-mediatek-4405150004",
+      "evidence": "title evidence: _4G/5G Modem System Validation and AI Software Engineer",
+      "notes": "LinkedIn public search card; visible company=MediaTek; visible location=Taipei, Taipei City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "SR. DATA SCIENTIST, ASSEMBLY & TEST",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-assembly-test-at-micron-technology-4458615817",
+      "evidence": "title evidence: SR. DATA SCIENTIST, ASSEMBLY & TEST",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "Sr Data Scientist",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-at-micron-technology-4469464054",
+      "evidence": "title evidence: Sr Data Scientist",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "Sr Data Scientist",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-at-micron-technology-4469446517",
+      "evidence": "title evidence: Sr Data Scientist",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taoyuan District, Taoyuan City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "SR DATA SCIENTIST",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-at-micron-technology-4461645692",
+      "evidence": "title evidence: SR DATA SCIENTIST",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taoyuan District, Taoyuan City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "SENIOR DATA SCIENTIST",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/senior-data-scientist-at-micron-technology-4467556167",
+      "evidence": "title evidence: SENIOR DATA SCIENTIST",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "DATA SCIENTIST, SMAI OI (AI Solutions Development)",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/data-scientist-smai-oi-ai-solutions-development-at-micron-technology-4482630758",
+      "evidence": "title evidence: DATA SCIENTIST, SMAI OI (AI Solutions Development)",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "SR DATA SCIENTIST, SMAI OI",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-smai-oi-at-micron-technology-4410839383",
+      "evidence": "title evidence: SR DATA SCIENTIST, SMAI OI",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taoyuan District, Taoyuan City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "SR AI Engineer",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/sr-ai-engineer-at-micron-technology-4471587951",
+      "evidence": "title evidence: SR AI Engineer",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "SR AI Engineer",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/sr-ai-engineer-at-micron-technology-4471594683",
+      "evidence": "title evidence: SR AI Engineer",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taoyuan District, Taoyuan City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "DATA SCIENTIST, SMAI OI (Full Stack development)",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/data-scientist-smai-oi-full-stack-development-at-micron-technology-4458948732",
+      "evidence": "title evidence: DATA SCIENTIST, SMAI OI (Full Stack development)",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "Frontend Central Product Integration Engineering (cPIE) AI Transformation Skill Management Engineer",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/frontend-central-product-integration-engineering-cpie-ai-transformation-skill-management-engineer-at-micron-technology-4410845261",
+      "evidence": "title evidence: Frontend Central Product Integration Engineering (cPIE) AI Transformation Skill Management Engineer",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "title": "Senior Full Stack AI Engineer, E2E AI solution",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/senior-full-stack-ai-engineer-e2e-ai-solution-at-micron-technology-4461946856",
+      "evidence": "title evidence: Senior Full Stack AI Engineer, E2E AI solution",
+      "notes": "LinkedIn public search card; visible company=Micron Technology; visible location=Taichung City, Taichung City, Taiwan"
+    },
+    {
+      "company": "AMD",
+      "location": "Singapore",
+      "title": "Product Development Engineer -Agentic AI & Data Analytics",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://sg.linkedin.com/jobs/view/product-development-engineer-agentic-ai-data-analytics-at-amd-4464775837",
+      "evidence": "title evidence: Product Development Engineer -Agentic AI & Data Analytics",
+      "notes": "LinkedIn public search card; visible company=AMD; visible location=Singapore, Singapore"
+    },
+    {
+      "company": "AMD",
+      "location": "Singapore",
+      "title": "Junior Agentic AI Software Development Engineer",
+      "level": "Junior/New grad",
+      "linkedin_jobs_url": "https://sg.linkedin.com/jobs/view/junior-agentic-ai-software-development-engineer-at-amd-4474836027",
+      "evidence": "title evidence: Junior Agentic AI Software Development Engineer",
+      "notes": "LinkedIn public search card; visible company=AMD; visible location=Singapore, Singapore"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Taiwan",
+      "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
+      "level": "Junior/New grad",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/research-scientist-deep-learning-and-computer-vision-new-college-graduate-at-nvidia-4427244058",
+      "evidence": "title evidence: Research Scientist, Deep Learning and Computer Vision - New College Graduate",
+      "notes": "LinkedIn public search card; visible company=NVIDIA; visible location=Taipei, Taipei City, Taiwan"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Taiwan",
+      "title": "AI Computing Software Development Engineer, TensorRT-LLM",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/ai-computing-software-development-engineer-tensorrt-llm-at-nvidia-4451452930",
+      "evidence": "title evidence: AI Computing Software Development Engineer, TensorRT-LLM",
+      "notes": "LinkedIn public search card; visible company=NVIDIA; visible location=Hsinchu City, Taiwan, Taiwan"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Taiwan",
+      "title": "AI Computing Software Development Engineer, TensorRT-LLM",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://tw.linkedin.com/jobs/view/ai-computing-software-development-engineer-tensorrt-llm-at-nvidia-4451457969",
+      "evidence": "title evidence: AI Computing Software Development Engineer, TensorRT-LLM",
+      "notes": "LinkedIn public search card; visible company=NVIDIA; visible location=Taipei, Taipei City, Taiwan"
+    },
+    {
+      "company": "Apple",
+      "location": "Singapore",
+      "title": "Machine Learning Researcher, Image/ Video Generation",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://sg.linkedin.com/jobs/view/machine-learning-researcher-image-video-generation-at-apple-4414159660",
+      "evidence": "title evidence: Machine Learning Researcher, Image/ Video Generation",
+      "notes": "LinkedIn public search card; visible company=Apple; visible location=Singapore, Singapore"
+    },
+    {
+      "company": "Apple",
+      "location": "Singapore",
+      "title": "Software Engineer, Generative AI & ML",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://sg.linkedin.com/jobs/view/software-engineer-generative-ai-ml-at-apple-4414161575",
+      "evidence": "title evidence: Software Engineer, Generative AI & ML",
+      "notes": "LinkedIn public search card; visible company=Apple; visible location=Singapore, Singapore"
+    },
+    {
+      "company": "Apple",
+      "location": "Singapore",
+      "title": "Apple Media Products - Senior Machine Learning Engineer, Language AI",
+      "level": "Senior",
+      "linkedin_jobs_url": "https://sg.linkedin.com/jobs/view/apple-media-products-senior-machine-learning-engineer-language-ai-at-apple-4481643012",
+      "evidence": "title evidence: Apple Media Products - Senior Machine Learning Engineer, Language AI",
+      "notes": "LinkedIn public search card; visible company=Apple; visible location=Singapore, Singapore"
+    },
+    {
+      "company": "Apple",
+      "location": "Singapore",
+      "title": "Machine Learning Engineer, Strategic Data Solutions",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://sg.linkedin.com/jobs/view/machine-learning-engineer-strategic-data-solutions-at-apple-4414166470",
+      "evidence": "title evidence: Machine Learning Engineer, Strategic Data Solutions",
+      "notes": "LinkedIn public search card; visible company=Apple; visible location=Singapore, Singapore"
+    },
+    {
+      "company": "Apple",
+      "location": "Singapore",
+      "title": "APAC Data Scientist, Ad Platforms",
+      "level": "Unknown",
+      "linkedin_jobs_url": "https://sg.linkedin.com/jobs/view/apac-data-scientist-ad-platforms-at-apple-4494376825",
+      "evidence": "title evidence: APAC Data Scientist, Ad Platforms",
+      "notes": "LinkedIn public search card; visible company=Apple; visible location=Singapore, Singapore"
+    }
+  ],
+  "search_notes": [
+    {
+      "company": "MediaTek",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "found",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 9,
+          "rejected_sample": [
+            {
+              "title": "Artificial Intelligence for Video Compression - Research Scientist",
+              "company": "Qualcomm",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/artificial-intelligence-for-video-compression-research-scientist-at-qualcomm-4290888684",
+              "reason": "company mismatch: Qualcomm"
+            },
+            {
+              "title": "AI & Computer Vision Senior Software Algorithm Lead",
+              "company": "MediaTek",
+              "location": "Hsinchu, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/ai-computer-vision-senior-software-algorithm-lead-at-mediatek-4494776520",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Senior Algorithm Engineer",
+              "company": "KLA",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/senior-algorithm-engineer-at-kla-4462297358",
+              "reason": "company mismatch: KLA; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Image/Video Signal Processing and Compression Researcher",
+              "company": "MediaTek",
+              "location": "Hsinchu, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/image-video-signal-processing-and-compression-researcher-at-mediatek-4486562852",
+              "reason": "no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
+              "company": "NVIDIA",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/research-scientist-deep-learning-and-computer-vision-new-college-graduate-at-nvidia-4427244058",
+              "reason": "company mismatch: NVIDIA"
+            },
+            {
+              "title": "Algorithm Manager",
+              "company": "KLA",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/algorithm-manager-at-kla-4468399641",
+              "reason": "excluded seniority/business term; company mismatch: KLA; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Algorithm Developer (TCT)",
+              "company": "Applied Materials Taiwan",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/algorithm-developer-tct-at-applied-materials-taiwan-4484391137",
+              "reason": "company mismatch: Applied Materials Taiwan; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Algorithm Developer",
+              "company": "Applied Materials Taiwan",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/algorithm-developer-at-applied-materials-taiwan-4484381482",
+              "reason": "company mismatch: Applied Materials Taiwan; no AI evidence in title or job-specific snippet"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "MediaTek",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=MediaTek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Qualcomm",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Qualcomm",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Qualcomm+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Realtek",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "Sr. Data Scientist (AI Lab)",
+              "company": "TrendAI",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-ai-lab-at-trendai-4383484848",
+              "reason": "company mismatch: TrendAI"
+            },
+            {
+              "title": "Senior Research Scientist",
+              "company": "MediaTek",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/senior-research-scientist-at-mediatek-4405134881",
+              "reason": "company mismatch: MediaTek"
+            },
+            {
+              "title": "Research Scientist",
+              "company": "MediaTek",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/research-scientist-at-mediatek-4405136850",
+              "reason": "company mismatch: MediaTek"
+            },
+            {
+              "title": "Staff Machine Learning Scientist",
+              "company": "Netskope",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-machine-learning-scientist-at-netskope-4484269961",
+              "reason": "excluded seniority/business term; company mismatch: Netskope"
+            },
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632849",
+              "reason": "excluded seniority/business term; company mismatch: Micron Technology"
+            },
+            {
+              "title": "AI 資料科學家_理級（內湖） - TWII01290",
+              "company": "Compal",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/ai-%E8%B3%87%E6%96%99%E7%A7%91%E5%AD%B8%E5%AE%B6-%E7%90%86%E7%B4%9A%EF%BC%88%E5%85%A7%E6%B9%96%EF%BC%89-twii01290-at-compal-4407610611",
+              "reason": "company mismatch: Compal"
+            },
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taoyuan District, Taoyuan City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632858",
+              "reason": "excluded seniority/business term; company mismatch: Micron Technology"
+            },
+            {
+              "title": "Senior Data Scientist",
+              "company": "Qnity",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/senior-data-scientist-at-qnity-4486844560",
+              "reason": "company mismatch: Qnity"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Realtek",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Realtek+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "AI Scientist (Document AI) – SAP Labs East Asia Singapore",
+              "company": "SAP",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-scientist-document-ai-%E2%80%93-sap-labs-east-asia-singapore-at-sap-4484347516",
+              "reason": "company mismatch: SAP"
+            },
+            {
+              "title": "AI/ML Scientist/Senior AI/ML Scientist – Digital Health",
+              "company": "InnoCellence",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-ml-scientist-senior-ai-ml-scientist-%E2%80%93-digital-health-at-innocellence-4487979648",
+              "reason": "company mismatch: InnoCellence"
+            },
+            {
+              "title": "Staff/ Senior Data Scientist, Multimodal AI, AI Practice",
+              "company": "GovTech Singapore",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/staff-senior-data-scientist-multimodal-ai-ai-practice-at-govtech-singapore-4457460942",
+              "reason": "excluded seniority/business term; company mismatch: GovTech Singapore"
+            },
+            {
+              "title": "Research Scientist (Predicative Quality), IPV, ARTC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/research-scientist-predicative-quality-ipv-artc-at-a-star-agency-for-science-technology-and-research-4403179125",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "Data Scientist/Senior Data Scientist – Digital Health & AI",
+              "company": "InnoCellence",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/data-scientist-senior-data-scientist-%E2%80%93-digital-health-ai-at-innocellence-4497377484",
+              "reason": "company mismatch: InnoCellence"
+            },
+            {
+              "title": "Data Scientist/AI, Vice President - Leading Financial Services Firm",
+              "company": "Kerry Consulting",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/data-scientist-ai-vice-president-leading-financial-services-firm-at-kerry-consulting-4494817786",
+              "reason": "company mismatch: Kerry Consulting"
+            },
+            {
+              "title": "Senior Scientist, AI for Health, BII",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-scientist-ai-for-health-bii-at-a-star-agency-for-science-technology-and-research-4410026511",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "Lead Applied Scientist, Neurips APAC",
+              "company": "Mistral",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/lead-applied-scientist-neurips-apac-at-mistral-4498260320",
+              "reason": "excluded seniority/business term; company mismatch: Mistral"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "TSMC",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "TSMC",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=TSMC+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Phison",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Phison",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Phison+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "Senior Scientist, AI for Health, BII",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-scientist-ai-for-health-bii-at-a-star-agency-for-science-technology-and-research-4410026511",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "AI/ML Scientist/Senior AI/ML Scientist – Digital Health",
+              "company": "InnoCellence",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-ml-scientist-senior-ai-ml-scientist-%E2%80%93-digital-health-at-innocellence-4487979648",
+              "reason": "company mismatch: InnoCellence"
+            },
+            {
+              "title": "Data Scientist/Senior Data Scientist – Digital Health & AI",
+              "company": "InnoCellence",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/data-scientist-senior-data-scientist-%E2%80%93-digital-health-ai-at-innocellence-4497377484",
+              "reason": "company mismatch: InnoCellence"
+            },
+            {
+              "title": "Scientist, Centre for Frontier AI Research, IAIC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/scientist-centre-for-frontier-ai-research-iaic-at-a-star-agency-for-science-technology-and-research-4482463053",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "AI Research Scientist",
+              "company": "NVIDIA",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-research-scientist-at-nvidia-4410869513",
+              "reason": "company mismatch: NVIDIA"
+            },
+            {
+              "title": "AI Scientist (Document AI) – SAP Labs East Asia Singapore",
+              "company": "SAP",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-scientist-document-ai-%E2%80%93-sap-labs-east-asia-singapore-at-sap-4484347516",
+              "reason": "company mismatch: SAP"
+            },
+            {
+              "title": "Senior Scientist I, AI/ML for Drug Discovery",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-scientist-i-ai-ml-for-drug-discovery-at-a-star-agency-for-science-technology-and-research-4418155377",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "Research Scientist (Predicative Quality), IPV, ARTC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/research-scientist-predicative-quality-ipv-artc-at-a-star-agency-for-science-technology-and-research-4403179125",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Micron",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "found",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 12,
+          "rejected_sample": [
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taoyuan District, Taoyuan City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632858",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632849",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Sr. Manager, Data Science, SMAI",
+              "company": "Micron Technology",
+              "location": "Taoyuan District, Taoyuan City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-manager-data-science-smai-at-micron-technology-4480230059",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Sr. Manager, Data Science, SMAI",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-manager-data-science-smai-at-micron-technology-4480230061",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Senior Research Scientist",
+              "company": "MediaTek",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/senior-research-scientist-at-mediatek-4405134881",
+              "reason": "company mismatch: MediaTek"
+            },
+            {
+              "title": "Member of Technical Staff - Agentic AI Architect",
+              "company": "Micron Technology",
+              "location": "Taoyuan District, Taoyuan City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/member-of-technical-staff-agentic-ai-architect-at-micron-technology-4472544709",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Research Scientist",
+              "company": "MediaTek",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/research-scientist-at-mediatek-4405136850",
+              "reason": "company mismatch: MediaTek"
+            },
+            {
+              "title": "Member of Technical Staff - Agentic AI Architect",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/member-of-technical-staff-agentic-ai-architect-at-micron-technology-4472548520",
+              "reason": "excluded seniority/business term"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Micron",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Micron+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Synology",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Synology",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Synology+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "Expert Algorithm Engineer, (Computer Vision & Multimodal AI) - Marketplace Intelligence & Data",
+              "company": "Shopee",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/expert-algorithm-engineer-computer-vision-multimodal-ai-marketplace-intelligence-data-at-shopee-4472536454",
+              "reason": "company mismatch: Shopee"
+            },
+            {
+              "title": "6G AI Researcher - Computer Vision & Physical Intelligence",
+              "company": "China Telecom Singapore Innovation Research Institute",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/6g-ai-researcher-computer-vision-physical-intelligence-at-china-telecom-singapore-innovation-research-institute-4483824593",
+              "reason": "company mismatch: China Telecom Singapore Innovation Research Institute"
+            },
+            {
+              "title": "AI Scientist (Document AI) – SAP Labs East Asia Singapore",
+              "company": "SAP",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-scientist-document-ai-%E2%80%93-sap-labs-east-asia-singapore-at-sap-4484347516",
+              "reason": "company mismatch: SAP"
+            },
+            {
+              "title": "Research Scientist (Predicative Quality), IPV, ARTC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/research-scientist-predicative-quality-ipv-artc-at-a-star-agency-for-science-technology-and-research-4403179125",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "Algorithm Engineer (Multimodal AI & Trust Intelligence), Marketplace Intelligence & Data (2027 Graduate)",
+              "company": "Shopee",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/algorithm-engineer-multimodal-ai-trust-intelligence-marketplace-intelligence-data-2027-graduate-at-shopee-4444878368",
+              "reason": "company mismatch: Shopee"
+            },
+            {
+              "title": "Expert Algorithm Engineer, (Multimodal AI & Trust Intelligence), Marketplace Intelligence & Data",
+              "company": "Shopee",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/expert-algorithm-engineer-multimodal-ai-trust-intelligence-marketplace-intelligence-data-at-shopee-4468767347",
+              "reason": "company mismatch: Shopee"
+            },
+            {
+              "title": "Staff/ Senior Data Scientist, Multimodal AI, AI Practice",
+              "company": "GovTech Singapore",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/staff-senior-data-scientist-multimodal-ai-ai-practice-at-govtech-singapore-4457460942",
+              "reason": "excluded seniority/business term; company mismatch: GovTech Singapore"
+            },
+            {
+              "title": "Senior Scientist I, AI/ML for Drug Discovery",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-scientist-i-ai-ml-for-drug-discovery-at-a-star-agency-for-science-technology-and-research-4418155377",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Cadence",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "Research Scientist",
+              "company": "Cerence AI",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/research-scientist-at-cerence-ai-4467328302",
+              "reason": "company mismatch: Cerence AI"
+            },
+            {
+              "title": "Staff Machine Learning Scientist",
+              "company": "Netskope",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-machine-learning-scientist-at-netskope-4484269961",
+              "reason": "excluded seniority/business term; company mismatch: Netskope"
+            },
+            {
+              "title": "Senior Algorithm Engineer",
+              "company": "KLA",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/senior-algorithm-engineer-at-kla-4462297358",
+              "reason": "company mismatch: KLA; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "ML Vision Engineer",
+              "company": "RetailNext",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/ml-vision-engineer-at-retailnext-4450160845",
+              "reason": "company mismatch: RetailNext"
+            },
+            {
+              "title": "Machine Learning & Generative AI Engineer, up to Staff",
+              "company": "Qualcomm",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/machine-learning-generative-ai-engineer-up-to-staff-at-qualcomm-4438303659",
+              "reason": "excluded seniority/business term; company mismatch: Qualcomm"
+            },
+            {
+              "title": "Senior AI Engineer – Depth Estimation and Dense Scene Understanding",
+              "company": "Qualcomm",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-depth-estimation-and-dense-scene-understanding-at-qualcomm-4438924922",
+              "reason": "company mismatch: Qualcomm"
+            },
+            {
+              "title": "TTS Research Engineer",
+              "company": "Cerence AI",
+              "location": "Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/tts-research-engineer-at-cerence-ai-4468341833",
+              "reason": "company mismatch: Cerence AI; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI)",
+              "company": "Binance",
+              "location": "Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/data-scientist-%E2%80%93-computer-vision-ai-manipulation-detection-risk-ai-at-binance-4488384044",
+              "reason": "company mismatch: Binance"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Cadence",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Cadence+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Synopsys",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Synopsys",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Synopsys+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "Senior Algorithms Specialist | Master / PhD",
+              "company": "Reolink",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-algorithms-specialist-master-phd-at-reolink-4497888861",
+              "reason": "company mismatch: Reolink; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "AI Scientist (Document AI) – SAP Labs East Asia Singapore",
+              "company": "SAP",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-scientist-document-ai-%E2%80%93-sap-labs-east-asia-singapore-at-sap-4484347516",
+              "reason": "company mismatch: SAP"
+            },
+            {
+              "title": "Senior Algorithm Engineer (Large Models & Autonomous Driving)",
+              "company": "PERSOL APAC",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-algorithm-engineer-large-models-autonomous-driving-at-persol-apac-4395926742",
+              "reason": "company mismatch: PERSOL APAC; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Agentic AI Engineer / Specialist (Algorithms)",
+              "company": "Reolink",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/agentic-ai-engineer-specialist-algorithms-at-reolink-4498105336",
+              "reason": "company mismatch: Reolink"
+            },
+            {
+              "title": "Machine Learning Engineer",
+              "company": "Keysight Technologies",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/machine-learning-engineer-at-keysight-technologies-4483034186",
+              "reason": "company mismatch: Keysight Technologies"
+            },
+            {
+              "title": "Senior Data Scientist",
+              "company": "STMicroelectronics",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-data-scientist-at-stmicroelectronics-4434295672",
+              "reason": "company mismatch: STMicroelectronics"
+            },
+            {
+              "title": "Research Scientist (Predicative Quality), IPV, ARTC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/research-scientist-predicative-quality-ipv-artc-at-a-star-agency-for-science-technology-and-research-4403179125",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "Applied AI Specialist (Agentic AI & ML)",
+              "company": "Reolink",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/applied-ai-specialist-agentic-ai-ml-at-reolink-4497886961",
+              "reason": "company mismatch: Reolink"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Trend Micro",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "Sr. Data Scientist (AI Lab)",
+              "company": "TrendAI",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-ai-lab-at-trendai-4383484848",
+              "reason": "company mismatch: TrendAI"
+            },
+            {
+              "title": "Staff Machine Learning Scientist",
+              "company": "Netskope",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-machine-learning-scientist-at-netskope-4484269961",
+              "reason": "excluded seniority/business term; company mismatch: Netskope"
+            },
+            {
+              "title": "Sr. AI Engineer (LLM & Security)",
+              "company": "TrendAI",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-ai-engineer-llm-security-at-trendai-4383493548",
+              "reason": "company mismatch: TrendAI"
+            },
+            {
+              "title": "Sr. AI Engineer (LLM & Security)",
+              "company": "TrendAI",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-ai-engineer-llm-security-at-trendai-4491795974",
+              "reason": "company mismatch: TrendAI"
+            },
+            {
+              "title": "Senior Research Scientist",
+              "company": "MediaTek",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/senior-research-scientist-at-mediatek-4405134881",
+              "reason": "company mismatch: MediaTek"
+            },
+            {
+              "title": "Research Scientist",
+              "company": "MediaTek",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/research-scientist-at-mediatek-4405136850",
+              "reason": "company mismatch: MediaTek"
+            },
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632849",
+              "reason": "excluded seniority/business term; company mismatch: Micron Technology"
+            },
+            {
+              "title": "Security Machine Learning Engineer/ Researcher",
+              "company": "Stellar Cyber",
+              "location": "Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/security-machine-learning-engineer-researcher-at-stellar-cyber-4479282006",
+              "reason": "company mismatch: Stellar Cyber"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Trend Micro",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Trend+Micro+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Appier",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Appier",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Appier+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "AI Engineer--Conversational AI",
+              "company": "Arros AI",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-engineer-conversational-ai-at-arros-ai-4484462363",
+              "reason": "company mismatch: Arros AI"
+            },
+            {
+              "title": "Applied AI Engineer, Speech and Voice",
+              "company": "Talkpush",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/applied-ai-engineer-speech-and-voice-at-talkpush-4493615676",
+              "reason": "company mismatch: Talkpush"
+            },
+            {
+              "title": "Software Engineer, Generative AI & ML",
+              "company": "Apple",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/software-engineer-generative-ai-ml-at-apple-4414161575",
+              "reason": "company mismatch: Apple"
+            },
+            {
+              "title": "Expert Algorithm Engineer, (Multimodal AI & Trust Intelligence), Marketplace Intelligence & Data",
+              "company": "Shopee",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/expert-algorithm-engineer-multimodal-ai-trust-intelligence-marketplace-intelligence-data-at-shopee-4468767347",
+              "reason": "company mismatch: Shopee"
+            },
+            {
+              "title": "AI Scientist (Document AI) – SAP Labs East Asia Singapore",
+              "company": "SAP",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-scientist-document-ai-%E2%80%93-sap-labs-east-asia-singapore-at-sap-4484347516",
+              "reason": "company mismatch: SAP"
+            },
+            {
+              "title": "Expert Algorithm Engineer, (Computer Vision & Multimodal AI) - Marketplace Intelligence & Data",
+              "company": "Shopee",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/expert-algorithm-engineer-computer-vision-multimodal-ai-marketplace-intelligence-data-at-shopee-4472536454",
+              "reason": "company mismatch: Shopee"
+            },
+            {
+              "title": "Lead Data Scientist - (Singapore Based)",
+              "company": "Agoda",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/lead-data-scientist-singapore-based-at-agoda-4482926558",
+              "reason": "excluded seniority/business term; company mismatch: Agoda"
+            },
+            {
+              "title": "Algorithm Engineer (Multimodal AI & Trust Intelligence), Marketplace Intelligence & Data (2027 Graduate)",
+              "company": "Shopee",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/algorithm-engineer-multimodal-ai-trust-intelligence-marketplace-intelligence-data-2027-graduate-at-shopee-4444878368",
+              "reason": "company mismatch: Shopee"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Intel",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "no relevant result",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 0,
+          "rejected_sample": [
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632849",
+              "reason": "excluded seniority/business term; company mismatch: Micron Technology"
+            },
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taoyuan District, Taoyuan City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632858",
+              "reason": "excluded seniority/business term; company mismatch: Micron Technology"
+            },
+            {
+              "title": "Artificial Intelligence for Video Compression - Research Scientist",
+              "company": "Qualcomm",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/artificial-intelligence-for-video-compression-research-scientist-at-qualcomm-4290888684",
+              "reason": "company mismatch: Qualcomm"
+            },
+            {
+              "title": "Machine Learning & Generative AI Engineer, up to Staff",
+              "company": "Qualcomm",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/machine-learning-generative-ai-engineer-up-to-staff-at-qualcomm-4438303659",
+              "reason": "excluded seniority/business term; company mismatch: Qualcomm"
+            },
+            {
+              "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
+              "company": "NVIDIA",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/research-scientist-deep-learning-and-computer-vision-new-college-graduate-at-nvidia-4427244058",
+              "reason": "company mismatch: NVIDIA"
+            },
+            {
+              "title": "Algorithm Manager",
+              "company": "KLA",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/algorithm-manager-at-kla-4468399641",
+              "reason": "excluded seniority/business term; company mismatch: KLA; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "SR. DATA SCIENTIST, ASSEMBLY & TEST",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-assembly-test-at-micron-technology-4458615817",
+              "reason": "company mismatch: Micron Technology"
+            },
+            {
+              "title": "Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI)",
+              "company": "Binance",
+              "location": "Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/data-scientist-%E2%80%93-computer-vision-ai-manipulation-detection-risk-ai-at-binance-4488384044",
+              "reason": "company mismatch: Binance"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Intel",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Intel+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "AMD",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "AMD",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "found",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=AMD+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 2,
+          "rejected_sample": [
+            {
+              "title": "Staff Researcher- Machine Learning Systems",
+              "company": "AMD",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/staff-researcher-machine-learning-systems-at-amd-4488280445",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "AI Research Scientist",
+              "company": "NVIDIA",
+              "location": "Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/ai-research-scientist-at-nvidia-4410869513",
+              "reason": "company mismatch: NVIDIA"
+            },
+            {
+              "title": "Research Scientist - AI",
+              "company": "NVIDIA",
+              "location": "Queenstown, Central Singapore Community Development Council, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/research-scientist-ai-at-nvidia-4436878216",
+              "reason": "company mismatch: NVIDIA"
+            },
+            {
+              "title": "Senior Algorithm Engineer (Large Models & Autonomous Driving)",
+              "company": "PERSOL APAC",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-algorithm-engineer-large-models-autonomous-driving-at-persol-apac-4395926742",
+              "reason": "company mismatch: PERSOL APAC; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Data Scientist 2",
+              "company": "Lam Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/data-scientist-2-at-lam-research-4490266338",
+              "reason": "company mismatch: Lam Research"
+            },
+            {
+              "title": "Researcher",
+              "company": "Microsoft",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/researcher-at-microsoft-4462169750",
+              "reason": "company mismatch: Microsoft; no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Research Scientist (Predicative Quality), IPV, ARTC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/research-scientist-predicative-quality-ipv-artc-at-a-star-agency-for-science-technology-and-research-4403179125",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "Device Modeling AI/ML Software Engineer",
+              "company": "Keysight Technologies",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/device-modeling-ai-ml-software-engineer-at-keysight-technologies-4469753477",
+              "reason": "company mismatch: Keysight Technologies"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "found",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 3,
+          "rejected_sample": [
+            {
+              "title": "Artificial Intelligence for Video Compression - Research Scientist",
+              "company": "Qualcomm",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/artificial-intelligence-for-video-compression-research-scientist-at-qualcomm-4290888684",
+              "reason": "company mismatch: Qualcomm"
+            },
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taoyuan District, Taoyuan City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632858",
+              "reason": "excluded seniority/business term; company mismatch: Micron Technology"
+            },
+            {
+              "title": "Staff/Principal Data Scientist - Smart Manufacturing and AI",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-principal-data-scientist-smart-manufacturing-and-ai-at-micron-technology-4487632849",
+              "reason": "excluded seniority/business term; company mismatch: Micron Technology"
+            },
+            {
+              "title": "Staff Machine Learning Scientist",
+              "company": "Netskope",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/staff-machine-learning-scientist-at-netskope-4484269961",
+              "reason": "excluded seniority/business term; company mismatch: Netskope"
+            },
+            {
+              "title": "Machine Learning & Generative AI Engineer, up to Staff",
+              "company": "Qualcomm",
+              "location": "Hsinchu City, Taiwan, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/machine-learning-generative-ai-engineer-up-to-staff-at-qualcomm-4438303659",
+              "reason": "excluded seniority/business term; company mismatch: Qualcomm"
+            },
+            {
+              "title": "SR. DATA SCIENTIST, ASSEMBLY & TEST",
+              "company": "Micron Technology",
+              "location": "Taichung City, Taichung City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/sr-data-scientist-assembly-test-at-micron-technology-4458615817",
+              "reason": "company mismatch: Micron Technology"
+            },
+            {
+              "title": "AI Machine Learning Software Engineer, up to Staff (Taipei)",
+              "company": "Qualcomm",
+              "location": "Taipei, Taipei City, Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/ai-machine-learning-software-engineer-up-to-staff-taipei-at-qualcomm-4368009210",
+              "reason": "excluded seniority/business term; company mismatch: Qualcomm"
+            },
+            {
+              "title": "Data Scientist – Computer Vision / AI Manipulation Detection (Risk AI)",
+              "company": "Binance",
+              "location": "Taiwan",
+              "url": "https://tw.linkedin.com/jobs/view/data-scientist-%E2%80%93-computer-vision-ai-manipulation-detection-risk-ai-at-binance-4488384044",
+              "reason": "company mismatch: Binance"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Apple",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Apple",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "found",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 200,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Apple+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": true,
+          "cards_parsed": 60,
+          "status": "ok",
+          "blocker": null,
+          "accepted_count": 5,
+          "rejected_sample": [
+            {
+              "title": "Apple Media Products - Machine Learning Engineering Manager",
+              "company": "Apple",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/apple-media-products-machine-learning-engineering-manager-at-apple-4483276926",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Siri Language Engineer (Vietnamese)",
+              "company": "Apple",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/siri-language-engineer-vietnamese-at-apple-4470313307",
+              "reason": "no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Siri Language Engineer (Filipino)",
+              "company": "Apple",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/siri-language-engineer-filipino-at-apple-4470088356",
+              "reason": "no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "Expert Algorithm Engineer, (Computer Vision & Multimodal AI) - Marketplace Intelligence & Data",
+              "company": "Shopee",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/expert-algorithm-engineer-computer-vision-multimodal-ai-marketplace-intelligence-data-at-shopee-4472536454",
+              "reason": "company mismatch: Shopee"
+            },
+            {
+              "title": "Machine Learning Engineer Manager - APAC",
+              "company": "Apple",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/machine-learning-engineer-manager-apac-at-apple-4477967812",
+              "reason": "excluded seniority/business term"
+            },
+            {
+              "title": "Siri Language Engineer (Indonesia and Malay)",
+              "company": "Apple",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/siri-language-engineer-indonesia-and-malay-at-apple-4470086507",
+              "reason": "no AI evidence in title or job-specific snippet"
+            },
+            {
+              "title": "(Senior) Research Scientist - Generative AI, Agentic AI & Foundation Models for Healthcare, IAIC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/senior-research-scientist-generative-ai-agentic-ai-foundation-models-for-healthcare-iaic-at-a-star-agency-for-science-technology-and-research-4429544782",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            },
+            {
+              "title": "Embodied AI Scientist, IAIC",
+              "company": "A*STAR - Agency for Science, Technology and Research",
+              "location": "Singapore, Singapore",
+              "url": "https://sg.linkedin.com/jobs/view/embodied-ai-scientist-iaic-at-a-star-agency-for-science-technology-and-research-4427699934",
+              "reason": "company mismatch: A*STAR - Agency for Science, Technology and Research"
+            }
+          ]
+        }
+      ],
+      "blocker": null,
+      "refreshed_url": null
+    },
+    {
+      "company": "Google",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Google",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Google+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Meta",
+      "location": "Taiwan",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Taiwan",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    },
+    {
+      "company": "Meta",
+      "location": "Singapore",
+      "fixed_url": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+      "status": "blocked",
+      "attempts": [
+        {
+          "query": "fixed",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "http_status": 429,
+          "final_url": "https://www.linkedin.com/jobs/search/?keywords=Meta+%28AI+OR+%22machine+learning%22+OR+%22data+scientist%22+OR+LLM+OR+%22deep+learning%22+OR+%22computer+vision%22%29&location=Singapore",
+          "readable": false,
+          "cards_parsed": 0,
+          "status": "blocked",
+          "blocker": "HTTP 429",
+          "accepted_count": 0,
+          "rejected_sample": []
+        }
+      ],
+      "blocker": "HTTP 429",
+      "refreshed_url": null
+    }
+  ]
+}
